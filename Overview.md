@@ -1,19 +1,20 @@
-Presenting: Office Space Cadets Hackathon Project
+**Presenting: Office Space Cadets Hackathon Project**
 
 Team Members: Lee Esner, Rosemary Kaskowitz, BJ Self, Matt Todd
 
-Goal: Create a team pairing station and report that provides information about pairing. Each person has an RFID that is associated with them. When they place their token on the TPS it indicates that they are entering a pairing session. 
+**Goal:** Create a team pairing station and report that provides information about pairing. Each person has an RFID that is associated with them. When they place their token on the TPS it indicates that they are entering a pairing session. 
 The TPS sends the RFID tag information for the pair to the server as well as gives a local indicator (light) that they are members in the pair and the TPS is working. The TPS communicates to the server via a Rest API. The Put call response contains the Photo and Name corresponding to the RFID.
 
 On the server the RFID tag is used as a key to look up the photo and name of the person associated with the tag, and it returns the photo, and logs names and start, end, and duration of the pairing session.
-Rules of the pair: If two people’s RFID tags are detected then a pairing session begins.
+
+**Rules of the pair:** If two people’s RFID tags are detected then a pairing session begins.
 If one person leaves the pair and returns within 10 minutes (future configuration item) then there is not a new session, just a continuation of the original. 
 If one or both people leave the pair at the same time – the session ends.
 
-Using the Report:
+**Using the Report:**
 Access the webpage at http://osc-backend.herokuapp.com/ to see data for pairs
 
-What's included:
+**What's included:**
 
 `Two RFID Tag Readers RC522 `
 
